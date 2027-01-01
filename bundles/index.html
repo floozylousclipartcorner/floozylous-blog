@@ -29,6 +29,14 @@ h2.section{margin:16px 0 2px;font-size:1.55rem}
 .card{padding:18px}
 .card .cardimg{width:58%;max-width:240px;margin:0 auto 12px;border-radius:10px}
 .shopspot{margin-top:10px}
+/* Starter Pack: hero image left, info right (stacks on small screens) */
+.starter-card{display:flex;gap:22px;align-items:flex-start;text-align:left}
+.starter-card .cardimg{width:38%;max-width:340px;flex:0 0 38%;margin:0}
+.starter-info{flex:1;min-width:0}
+@media (max-width:640px){
+  .starter-card{flex-direction:column}
+  .starter-card .cardimg{width:100%;max-width:360px;flex:none;margin:0 auto}
+}
 </style>
 </head>
 <body>
@@ -47,13 +55,15 @@ h2.section{margin:16px 0 2px;font-size:1.55rem}
   </section>
 
   <div class="cards">
-    <a class="card accent-rust" href="https://payhip.com/b/DinwK" target="_blank" rel="noopener">
+    <a class="card accent-rust starter-card" href="https://payhip.com/b/DinwK" target="_blank" rel="noopener">
       <img class="cardimg" src="/assets/sublimation-starter-pack.jpg" alt="Sublimation Starter Pack for Beginners — 25 designs, 4 guides and a pricing calculator">
+      <div class="starter-info">
       <h3>Sublimation Starter Pack for Beginners</h3>
       <p class="usage">CA$19.99</p>
       <p>New press, or tired of guessing? This is the pack I wish I'd had when I started. You get 25 ready-to-press designs — 4 glass cutting boards, 6 tumbler wraps, 8 coasters, 6 mug designs and a tea towel — so your first projects actually get finished, not abandoned in a folder.</p>
       <p>It also includes 4 plain-English starter guides: my sublimation checklist, a sizing cheat sheet, a press settings guide and a beginner mistakes page, plus a pricing calculator for when you're ready to sell what you make. No guessing sizes, no faded first mug if I can help it. Commercial use welcome on finished products.</p>
       <p class="more">Buy this bundle →</p>
+      </div>
     </a>
   </div>
 
