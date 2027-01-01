@@ -25,17 +25,17 @@
 .hero h1{margin:10px 0 6px}
 .hero p{margin-bottom:12px}
 h2.section{margin:16px 0 2px;font-size:1.55rem}
-.cards{padding:12px 0 6px;gap:14px}
+.cards{grid-template-columns:1fr;padding:12px 0 6px;gap:14px}
 .card{padding:18px}
 .card .cardimg{width:58%;max-width:240px;margin:0 auto 12px;border-radius:10px}
 .shopspot{margin-top:10px}
-/* Starter Pack: hero image left, info right (stacks on small screens) */
-.starter-card{display:flex;gap:22px;align-items:flex-start;text-align:left}
-.starter-card .cardimg{width:38%;max-width:340px;flex:0 0 38%;margin:0}
-.starter-info{flex:1;min-width:0}
+/* All bundles: hero image left, info right (stacks on small screens) */
+.bundle-card{display:flex;gap:22px;align-items:flex-start;text-align:left}
+.bundle-card .cardimg{width:38%;max-width:340px;flex:0 0 38%;margin:0}
+.bundle-info{flex:1;min-width:0}
 @media (max-width:640px){
-  .starter-card{flex-direction:column}
-  .starter-card .cardimg{width:100%;max-width:360px;flex:none;margin:0 auto}
+  .bundle-card{flex-direction:column}
+  .bundle-card .cardimg{width:100%;max-width:360px;flex:none;margin:0 auto}
 }
 </style>
 </head>
@@ -55,9 +55,9 @@ h2.section{margin:16px 0 2px;font-size:1.55rem}
   </section>
 
   <div class="cards">
-    <a class="card accent-rust starter-card" href="https://payhip.com/b/DinwK" target="_blank" rel="noopener">
+    <a class="card accent-rust bundle-card" href="https://payhip.com/b/DinwK" target="_blank" rel="noopener">
       <img class="cardimg" src="/assets/sublimation-starter-pack.jpg" alt="Sublimation Starter Pack for Beginners — 25 designs, 4 guides and a pricing calculator">
-      <div class="starter-info">
+      <div class="bundle-info">
       <h3>Sublimation Starter Pack for Beginners</h3>
       <p class="usage">CA$19.99</p>
       <p>New press, or tired of guessing? This is the pack I wish I'd had when I started. You get 25 ready-to-press designs — 4 glass cutting boards, 6 tumbler wraps, 8 coasters, 6 mug designs and a tea towel — so your first projects actually get finished, not abandoned in a folder.</p>
@@ -69,23 +69,27 @@ h2.section{margin:16px 0 2px;font-size:1.55rem}
 
   <h2 class="section">Mega Bundles</h2>
   <div class="cards">
-    <a class="card accent-sage" href="https://payhip.com/b/0WmnS" target="_blank" rel="noopener">
+    <a class="card accent-sage bundle-card" href="https://payhip.com/b/0WmnS" target="_blank" rel="noopener">
       <img class="cardimg" src="/assets/funny-farm-animals-50.jpg" alt="Funny Farm Animals Bundle — 50 cutting board designs">
+      <div class="bundle-info">
       <h3>Funny Farm Animals Bundle — 50 Designs</h3>
       <p class="usage">CA$29</p>
       <p>Fifty funny farm animal glass cutting board designs in one download — cows, chickens, pigs and more, ready to press for gifts and market stock. Commercial use welcome.</p>
       <p class="more">Buy this bundle →</p>
+      </div>
     </a>
   </div>
 
   <h2 class="section">Seasonal Bundles</h2>
   <div class="cards">
-    <a class="card accent-rust" href="https://payhip.com/b/8qAHf" target="_blank" rel="noopener">
+    <a class="card accent-rust bundle-card" href="https://payhip.com/b/8qAHf" target="_blank" rel="noopener">
       <img class="cardimg" src="/assets/galentines-bundle-15.jpg" alt="Galentine's Cutting Board Bundle — 15 designs">
+      <div class="bundle-info">
       <h3>Galentine's Cutting Board Bundle — 15 Designs</h3>
       <p class="usage">CA$15</p>
       <p>Fifteen glass cutting board designs for girls' night, brunch and charcuterie season — one download, ready to press for Galentine's gifts and market stock. Commercial use welcome.</p>
       <p class="more">Shop the Galentine's bundle →</p>
+      </div>
     </a>
     <div class="card">
       <h3>More Seasonal Bundles</h3>
